@@ -1,1 +1,15 @@
-Git commit test
+This is a lightweight viewer tool that wraps markdown-it.<br>
+（これはmarkdown-itをラッピングした軽量なビュワーツールです。）
+
+ダウンロードファイルの検証用ハッシュ値）
+<table>
+<tr>
+<th>Tag</th><th nowrap>PHP file</th><th>Hash(SHA-256)</th>
+</tr>
+<tr>
+<td>v1.0.0</td><td>linkcard.php</td><td>1efd4004c27dff4277a8ffea24de33c01abd36d53fb131d048fae24337fd9ba7</td>
+</tr>
+</table>
+
+* mainでの「Download ZIP」は、直近Tagの値と一致します
+* 自分で打つDosコマンド：certutil -hashfile linkcard.php SHA256
