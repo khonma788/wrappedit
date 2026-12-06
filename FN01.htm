@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<title>FN01</title>
+<META http-equiv="content-type" content="text/html; charset=UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"/>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/destyle.css@1.0.15/destyle.css"/>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/themes/prism.css"/>
+<link rel="stylesheet" href="https://www.bden.net/asker.css" type="text/css"/>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/khonma788/wrappedit@main/linkcard/style.min.css"/>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/khonma788/wrappedit@main/markdown/style.min.css"/>
+<script type="module">
+  import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.esm.min.mjs';
+  mermaid.initialize({ startOnLoad: true });
+</script>
+</head>
+<body>
+<!-- 記述箇所(Since) -->
+<script type="text/plain" class="js-markdown-zero">
+> ローカル環境下でそのまま使えるHTMLファイルです
+> レンサバへアップするような従来型でも支障なくお使い頂けます
+
+;;;info ルール
+* 入力ファイル`(FN01.htm)`：`UTF-8`,`LF`
+* 普通の`.html`ファイルとして、使える
+* <code><script ...  class="js-markdown-zero">&lt;/script></code>内に記載する
+* <code>&lt;/script></code>を書くと **HTMLパーサーが先に終了タグとして認識してしまう** ため、代わりに<code>&amp;lt;/script></code>と記述する
+;;;
+
+* 標準マークダウン
+* HTMLタグ
+* カスタムブロック
+
+;;;info
+;;;
+
+;;;info タイトル
+記事
+;;;
+
+;;;warning
+;;;
+
+;;;warning タイトル
+記事
+;;;
+
+;;;alert
+;;;
+
+;;;alert タイトル
+記事
+;;;
+
+<div style="display: flex; gap: 30px; flex-wrap: wrap; max-width: 100%;">
+
+;;;bden 5001
+運用グループ
+;;;
+
+;;;bden 5002
+公開アカウント
+;;;
+
+;;;bden 5003
+未使用
+;;;
+
+;;;bden 5004
+未使用
+;;;
+
+;;;bden 5005
+未登録
+;;;
+
+;;;bden 5006
+未登録
+;;;
+
+;;;bden 5007
+未登録
+;;;
+
+;;;bden 5008
+未登録
+;;;
+
+;;;bden 5009
+未登録
+;;;
+
+;;;bden 5010
+未登録
+;;;
+
+</div>
+
+* リンクカード
+
+https://www.yahoo.co.jp/
+
+https://www.google.co.jp/
+
+https://www.bden.net/
+
+https://www.siptables.net/
+
+* マーメイド
+<pre class="mermaid">
+graph TB
+    インターネット((インターネット))
+    ファイアウォール{ファイアウォール}
+    ルーター1[NTT貸借ルーター（ブリッジ）]
+    ルーター2[BBR-4HGルーター]
+    PC1[設置者PC]
+    PC2[押下者PC]
+
+    インターネット --- ファイアウォール
+    ファイアウォール --- ルーター1
+    ルーター1 --- ルーター2
+    ルーター1 --- ひかり電話
+    ルーター2 --- PC1
+    ルーター2 --- PC2
+</pre>
+
+<video controls preload="metadata" controls style="width: 640px; height: 360px;">
+<source src="https://images-assets.nasa.gov/video/Seeing%20Earth%20as%20Only%20NASA%20Can/Seeing%20Earth%20as%20Only%20NASA%20Can~orig.mp4?utm_source=chatgpt.com" type="video/mp4">
+<p>動画を再生するには、videoタグをサポートしたブラウザが必要です。</p>
+</video>
+
+* 画面拡大
+<article class="contentImg">
+<img src="https://images-assets.nasa.gov/image/PIA04921/PIA04921~large.jpg">
+</article>
+
+</script>
+<!-- /記述箇所(Until) -->
+
+<div id="image-modal">
+  <img id="modal-img">
+</div>
+
+<div class="wrappedit-editer"></div>
+
+    <footer class="wrappedit-footer">
+      <small class="wrappedit-footer__small">This HTML file is dedicated to the public domain under <a href="https://creativecommons.org" target="_blank" rel="noopener noreferrer">CC0 1.0 Universal</a>.<br>This does not affect the rights associated with external libraries or related files. Feel free to use this HTML file freely.<br>
+（日本語訳：このHTMLはCC0です。外部ライブラリ・関連ファイルの権利には影響しません。ご自由にお使いください。）</small>
+    </footer>
+
+    <!-- Bden -->
+    <script src="https://code.jquery.com/jquery-1.9.1.js"></script>
+    <script src="https://www.bden.net/bden.js"></script>
+    <!-- Prism(本体) -->
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/prism.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-markup-templating.min.js"></script>
+    <!-- 各言語用の Prism.js プラグイン -->
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-java.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-javascript.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-python.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-php.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-bash.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-csharp.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-c.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-cpp.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-css.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-json.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-perl.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-ruby.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-markup.min.js"></script>
+    <!-- マークダウン(本体) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/markdown-it/8.2.2/markdown-it.min.js"></script>
+    <!-- マークダウン(ラッパー：Wrappedit) -->
+    <script src="https://cdn.jsdelivr.net/gh/khonma788/wrappedit@main/linkcard/script.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/khonma788/wrappedit@main/markdown/full.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/khonma788/wrappedit@main/markdown/modal.min.js"></script>
+
+</body>
+</html>
