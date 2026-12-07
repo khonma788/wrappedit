@@ -22,12 +22,72 @@
 ;;;info ルール
 * 入力ファイル`(BN01.htm)`：`UTF-8`,`LF`
 * 普通の`.html`ファイルとして、使える
+* コードフェンス（<code>```言語 [ファイル名.拡張子]</code>）＝クラス名の右側を入れる
 * <code><script ...  class="js-markdown-zero">&lt;/script></code>内に記載する
 * <code>&lt;/script></code>を書くと **HTMLパーサーが先に終了タグとして認識してしまう** ため、代わりに<code>&amp;lt;/script></code>と記述する
 ;;;
 
 * 標準マークダウン
 * HTMLタグ
+* コード・ブロック
+
+```
+あいうえお
+```
+
+```php
+あいうえお
+```
+
+```php sample.php
+日本語
+```
+
+<table>
+<tr>
+<th>種類</th><th>クラス名</th><th>備考</th>
+</tr>
+<tr>
+<td>Java</td><td>language-java</td><td></td>
+</tr>
+<tr>
+<td>Javascript</td><td>language-javascript</td><td></td>
+</tr>
+<tr>
+<td>Python</td><td>language-python</td><td></td>
+</tr>
+<tr>
+<td>PHP</td><td>language-php</td><td></td>
+</tr>
+<tr>
+<td>sh</td><td>language-shell</td><td></td>
+</tr>
+<tr>
+<td>C#</td><td>language-csharp</td><td></td>
+</tr>
+<tr>
+<td>C</td><td>language-c</td><td></td>
+</tr>
+<tr>
+<td>C++</td><td>language-cpp</td><td></td>
+</tr>
+<tr>
+<td>CSS</td><td>language-css</td><td></td>
+</tr>
+<tr>
+<td>JSON</td><td>language-json</td><td></td>
+</tr>
+<tr>
+<td>Perl</td><td>language-perl</td><td></td>
+</tr>
+<tr>
+<td>Ruby</td><td>language-ruby</td><td></td>
+</tr>
+<tr>
+<td>HTML</td><td>language-html</td><td></td>
+</tr>
+</table>
+
 * カスタムブロック
 
 ;;;info
