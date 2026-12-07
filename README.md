@@ -1,6 +1,13 @@
 This is a lightweight viewer tool that wraps markdown-it.<br>
-（これはmarkdown-itをラッピングした軽量なビュワーツールです。）
-
+（これはmarkdown-itをラッピングした軽量なビュワーツールです。）<br>
+<br>
+We have prepared four versions of the HTML file.<br>
+（4パターンのHTMLファイルをご用意しています。）<br>
+BN01.htm 軽量で高速<br>
+BM01.htm マークダウン使用には一番オススメ（メニューあり）<br>
+FN01.htm フル機能<br>
+FM01.htm フル機能（メニューあり）<br>
+<br>
 ダウンロードファイルの検証用ハッシュ値）
 <table>
 <tr>
