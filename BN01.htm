@@ -21,10 +21,10 @@
 
 ;;;info ルール
 * 入力ファイル`(BN01.htm)`：`UTF-8`,`LF`
-* 普通の`.html`ファイルとして、使える
 * コードフェンス（<code>```言語 [ファイル名.拡張子]</code>）＝クラス名の右側を入れる
 * <code><script ...  class="js-markdown-zero">&lt;/script></code>内に記載する
 * <code>&lt;/script></code>を書くと **HTMLパーサーが先に終了タグとして認識してしまう** ため、代わりに<code>&amp;lt;/script></code>と記述する
+* `<table>`が壊れる様なら、`<table id="dummy">`へ！マークダウンCSSを適用させない
 ;;;
 
 * 標準マークダウン
@@ -120,6 +120,8 @@ https://www.google.co.jp/
 https://www.bden.net/
 
 https://www.siptables.net/
+
+https://mylist.siptables.net/
 
 * マーメイド
 <pre class="mermaid">

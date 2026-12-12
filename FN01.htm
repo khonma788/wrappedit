@@ -10,6 +10,33 @@
 <link rel="stylesheet" href="https://www.bden.net/asker.css" type="text/css"/>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/khonma788/wrappedit@main/linkcard/style.min.css"/>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/khonma788/wrappedit@main/markdown/style.min.css"/>
+<style>
+.sidetel {
+  float:left;
+position:absolute;
+  width:129px;
+  height:129px;
+  background-color: #FFFFFF;/*#f7f7f7;*/
+top: var(--posT);/*3450px;*/
+}
+.nicknameT,
+.sipuriT,
+.spekT {
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  color: #666666;
+  letter-spacing: 1px;
+}
+.profileT {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  color: #666666;
+  letter-spacing: 1px;
+  line-height: 1.7;
+  padding: 0 5px;
+  font-weight: 100;
+}
+</style>
 <script type="module">
   import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.esm.min.mjs';
   mermaid.initialize({ startOnLoad: true });
@@ -23,10 +50,10 @@
 
 ;;;info ルール
 * 入力ファイル`(FN01.htm)`：`UTF-8`,`LF`
-* 普通の`.html`ファイルとして、使える
 * コードフェンス（<code>```言語 [ファイル名.拡張子]</code>）＝クラス名の右側を入れる
 * <code><script ...  class="js-markdown-zero">&lt;/script></code>内に記載する
 * <code>&lt;/script></code>を書くと **HTMLパーサーが先に終了タグとして認識してしまう** ため、代わりに<code>&amp;lt;/script></code>と記述する
+* `<table>`が壊れる様なら、`<table id="dummy">`へ！マークダウンCSSを適用させない
 ;;;
 
 * 標準マークダウン
@@ -157,6 +184,9 @@
 
 </div>
 
+;;;bden mylist
+;;;
+
 * リンクカード
 
 https://www.yahoo.co.jp/
@@ -166,6 +196,8 @@ https://www.google.co.jp/
 https://www.bden.net/
 
 https://www.siptables.net/
+
+https://mylist.siptables.net/
 
 * マーメイド
 <pre class="mermaid">
